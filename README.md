@@ -304,15 +304,6 @@ FreshAlert provides a simple way to organize food inventory and quickly identify
 
 ---
 
-# 👨‍💻 Author
-
-**Rugved Zade**
-
-PGCP-BDA + PGCP-AI  
-C-DAC
-
----
-
 ## 📌 Project Status
 
 ✅ Registration  
